@@ -49,6 +49,10 @@ curl -s -o /dev/null -D- -r 0-99 \
 
 ## Conventions
 
+- **Every page carries a top-left 🏠 link back to the portal**
+  (`https://fred09280928.github.io/`). It is how these pages are found again;
+  do not ship a new page without it.
+
 - File names are `<topic>-g<gap>-<voice>-v<n>.mp4`, Korean allowed.
   Titles and tags (also Korean) live in `manifest.json`, which the page renders.
 - Bump `-v2`, `-v3` … for a re-encode instead of overwriting, so an old practice
